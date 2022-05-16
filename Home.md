@@ -1,5 +1,5 @@
-## Major components
-Payload tracker - "T-beam"
+# Major components
+## Payload tracker - "T-beam"
 This is an ESP32 TTGO T-Beam microcontroller. It has integrated GPS, LoRa, Bluetooth and WiFi. This device gets a GPS lock, and beacons to the ground station once per second with current coordinates. It also receives command packets from the ground station which can initiate cutdown of a drop of our stuffed Bear ppayload. The payload drop can be initiated manually from the ground station, or automatically at a hard-coded altitude. There is also a "lock" functionality which the ground station can inititate, which prevents the bear from being dropped.
 
 ## Ground station
