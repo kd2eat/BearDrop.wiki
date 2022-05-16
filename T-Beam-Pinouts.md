@@ -1,0 +1,23 @@
+# T-Beam Pinouts
+
+## Pins
+| Pin | Payload Function | Notes | | Pin | Payload Function | Notes |
+| --- | --- | --- | --- | --- |--- | --- |
+| VIN | | | | LORA_IO2 | Unavailable | 
+| GND | | | | LORA_IO1 | Unavailable |
+| GPIO2 | Available | No Pull-ups | | 3v3 | | |
+| GPIO13 | Cutdown | | | GPIO21 | OLED_SDA_3v3 | |
+| GPIO14 | Available | | | GPIO22 | OLED_SCL_3v3 | | 
+| GPIO25 | Available | DAC | | GND | | | 
+| GPIO33 | Available | | | 3v3 | | | 
+| GPIO32 | Unavailable | LoRa HPDIO2 | | GND | | | 
+| GPIO35 | Unavailable | PMU IRQ | | GPIO0 | Green LED | | 
+| GPIO15 | Red LED | | | GPIO4 | Blue LED | | 
+| RESET | Unavailable | | | GPIO23 | Unavailable | LoRa Reset |
+| SVN | Unavailable | | | RXD | GPS | | 
+| SVP | Unavailable | | | TXD | GPS | | 
+
+## LED Usage
+* Green - "One HZ LED" - flashes while software active
+* Red - "GPS LED" - off=no_time, blink=has_time, solid=has_lock
+* Blue - "Received Data" - Toggles as packets are received from the ground station
