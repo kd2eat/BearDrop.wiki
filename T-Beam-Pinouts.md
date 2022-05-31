@@ -9,7 +9,7 @@
 | GPIO13 | Cutdown | | | GPIO21 | OLED_SDA_3v3 | |
 | GPIO14 | Available | | | GPIO22 | OLED_SCL_3v3 | | 
 | GPIO25 | Available | DAC | | GND | | | 
-| GPIO33 | Available | | | 3v3 | | | 
+| GPIO33 | Unavailable | LoRa HPDIO1 | | 3v3 | | | 
 | GPIO32 | Unavailable | LoRa HPDIO2 | | GND | | | 
 | GPIO35 | Unavailable | PMU IRQ | | GPIO0 | Green LED | | 
 | GPIO15 | Red LED | | | GPIO4 | Blue LED | | 
