@@ -7,8 +7,8 @@
 | GND | | | | LORA_IO1 | Unavailable |
 | GPIO2 | Available | No Pull-ups | | 3v3 | | |
 | GPIO13 | Cutdown | | | GPIO21 | OLED_SDA_3v3 | |
-| GPIO14 | Available | | | GPIO22 | OLED_SCL_3v3 | | 
-| GPIO25 | Available | DAC | | GND | | | 
+| GPIO14 | Temp Sensor | | | GPIO22 | OLED_SCL_3v3 | | 
+| GPIO25 | Voltage Divider | DAC | | GND | | | 
 | GPIO33 | Unavailable | LoRa HPDIO1 | | 3v3 | | | 
 | GPIO32 | Unavailable | LoRa HPDIO2 | | GND | | | 
 | GPIO35 | Unavailable | PMU IRQ | | GPIO0 | Green LED | | 
