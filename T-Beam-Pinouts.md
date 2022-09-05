@@ -5,7 +5,7 @@
 | --- | --- | --- | --- | --- |--- | --- |
 | VIN | | | | LORA_IO2 | Unavailable | 
 | GND | | | | LORA_IO1 | Unavailable |
-| GPIO2 | Available | No Pull-ups | | 3v3 | | |
+| GPIO2 | Available - was servo for camera switch | No Pull-ups | | 3v3 | | |
 | GPIO13 | Cutdown | | | GPIO21 | OLED_SDA_3v3 | |
 | GPIO14 | Temp Sensor | | | GPIO22 | OLED_SCL_3v3 | | 
 | GPIO25 | Voltage Divider | DAC | | GND | | | 
