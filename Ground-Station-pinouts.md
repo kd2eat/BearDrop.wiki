@@ -10,11 +10,11 @@
 | Rx | Unavailable | | | 37 | Unavailable | Doesn't Work |
 | Tx | Unavailable | | | 38 | Unavailable | Doesn't Work |
 | RST | Unavailable | | | 39 |Unavailable | Doesn't Work |
-| 0 | Button | | | 34 | Unavailable | LoRa DI02 | 
-| 22 | Available | | |35 | Unavailable | LoRa DIO1 | 
+| 0 | Buzzer switch| | button | 34 | Unavailable | LoRa DI02 | 
+| 22 | Buzzer LED | | |35 | Unavailable | LoRa DIO1 | 
 | 19 | Unavailable | LoRa_MISO | | 32 | Drop Switch | | 
-| 23 | Available | | | 33 | Lock Safety Switch |  |
-| 18 | Unavailable | LoRa_CS | | 25 | Available | Integrated Board LED | 
+| 23 | Payload Cut Switch| | | 33 | Lock Safety Switch |  |
+| 18 | Unavailable | LoRa_CS | | 25 | Payload Cut LED | Integrated Board LED | 
 | 5 | Unavailable | LoRa_SCK  | | 26 | Unavailable | LoRa_DIO0 | 
 | 15 | Unavailable | OLED_SCL | | 27 | Unavailable | LoRa_MOSI |
 | 2 | WiFi Status (white) LED | | | 14 | Unavailable | LoRa_RST |
