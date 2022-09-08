@@ -11,8 +11,8 @@
 | GPIO25 | Voltage Divider | DAC | | GND | | | 
 | GPIO33 | Unavailable | LoRa HPDIO1 - 2.2k resistor | | 3v3 | | | 
 | GPIO32 | Unavailable | LoRa HPDIO2- 2.2k resistor | | GND | | | 
-| GPIO35 | Unavailable | PMU IRQ | | GPIO0 | Green LED | | 
-| GPIO15 | Red LED | | | GPIO4 | Blue LED | Built-in Red LED | 
+| GPIO35 | Unavailable | PMU IRQ | | GPIO0 | Buzzer | | 
+| GPIO15 | Parachute Cutdown | | | GPIO4 | Blue LED | Built-in Red LED | 
 | RESET | Unavailable | | | GPIO23 | Unavailable | LoRa Reset |
 | SVN | Unavailable | | | RXD | GPS | | 
 | SVP | Unavailable | | | TXD | GPS | | 
